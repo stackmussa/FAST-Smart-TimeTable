@@ -1,32 +1,34 @@
 {
-  "last_updated": 1795863057,
+  "last_updated": 1796009935,
   "changed_schools": [
-    "computing"
+    "computing",
+    "engineering"
   ],
   "changed_files": [
-    "Computing"
+    "Computing",
+    "Engineering"
   ],
   "status_changes": [
     {
-      "id": "FSC-MON-D502-1000-CYD2",
-      "course": "Func Eng Lab - 2",
+      "id": "FSC-MON-C401-1130-CSH",
+      "course": "Seerah",
       "day": "Monday",
-      "section": "CY-D2",
+      "section": "CS-H",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-THU-D304-1300-AIC",
-      "course": "Prog for AI",
+      "id": "FSC-THU-C311-1300-CSJ",
+      "course": "SDA",
       "day": "Thursday",
-      "section": "AI-C",
+      "section": "CS-J",
       "field": "is_cancelled",
       "old": true,
       "new": false,
       "school": "computing"
     }
   ],
-  "last_checked": "2026-11-28T10:50:57.980984Z"
+  "last_checked": "2026-11-30T03:38:55.871206Z"
 }
