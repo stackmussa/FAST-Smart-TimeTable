@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T04:51:49.040460Z",
+  "last_updated": "2026-12-01T23:26:53.115090Z",
   "classes": [
     {
       "id": "FSE-MON-B028-0830",
@@ -2942,6 +2942,27 @@
       "rag_summary": "BS CE (Batch 2026, Section CE-A) has Physics for Engineers in Room B-119 on Wednesday from 08:30 to 09:50."
     },
     {
+      "id": "FSE-WED-B119-0955",
+      "school": "School of Engineering",
+      "department": "CE",
+      "degree": "BS",
+      "batch": "2026",
+      "semester": "1st",
+      "course_name": "English Language Skills",
+      "section": "CE-A",
+      "instructor": "Ms. Hajra Khalid",
+      "room": "B-119",
+      "day": "Wednesday",
+      "time_start": "09:55",
+      "time_end": "11:15",
+      "is_lab": false,
+      "is_rescheduled": false,
+      "is_repeat": false,
+      "is_cancelled": false,
+      "is_elective": false,
+      "rag_summary": "BS CE (Batch 2026, Section CE-A) has English Language Skills in Room B-119 on Wednesday from 09:55 to 11:15."
+    },
+    {
       "id": "FSE-WED-B119-1250",
       "school": "School of Engineering",
       "department": "CE",
@@ -3087,6 +3108,27 @@
       "is_cancelled": false,
       "is_elective": false,
       "rag_summary": "BS Unknown (Batch Unknown, Section Unknown) has Resrved for IC Design in Room B-127 on Wednesday from 15:45 to 17:05."
+    },
+    {
+      "id": "FSE-WED-B129-0955",
+      "school": "School of Engineering",
+      "department": "Unknown",
+      "degree": "BS",
+      "batch": "Unknown",
+      "semester": "Unknown",
+      "course_name": "Reserved for",
+      "section": "FSM",
+      "instructor": "2026-12-02 00:00:00",
+      "room": "B-129",
+      "day": "Wednesday",
+      "time_start": "09:55",
+      "time_end": "11:15",
+      "is_lab": false,
+      "is_rescheduled": false,
+      "is_repeat": false,
+      "is_cancelled": false,
+      "is_elective": false,
+      "rag_summary": "BS Unknown (Batch Unknown, Section FSM) has Reserved for in Room B-129 on Wednesday from 09:55 to 11:15."
     },
     {
       "id": "FSE-WED-B129-1250",
