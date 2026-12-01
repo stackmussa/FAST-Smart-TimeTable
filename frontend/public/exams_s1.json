@@ -16,9 +16,9 @@
       "id": "EXAM-SS1012FunctionalEnglish-2026",
       "departments": [
         "CY",
-        "DS",
-        "AI",
         "SE",
+        "AI",
+        "DS",
         "CS"
       ],
       "batch": "2026",
@@ -53,9 +53,9 @@
       "id": "EXAM-EE2003ComputerOrganizationandAssemblyLanguage-2025",
       "departments": [
         "CY",
-        "DS",
         "AI",
-        "SE"
+        "SE",
+        "DS"
       ],
       "batch": "2025",
       "course_name": "EE2003 Computer Organization and Assembly Language",
@@ -182,8 +182,8 @@
       "id": "EXAM-AI4009GenerativeAI-2023",
       "departments": [
         "CS",
-        "AI",
-        "SE"
+        "SE",
+        "AI"
       ],
       "batch": "2023",
       "course_name": "AI4009 Generative AI",
@@ -218,9 +218,9 @@
       "id": "EXAM-SS2012TechnicalandBusinessWriting-2024",
       "departments": [
         "CS",
-        "DS",
+        "SE",
         "AI",
-        "SE"
+        "DS"
       ],
       "batch": "2024",
       "course_name": "SS2012 Technical and Business Writing",
@@ -232,9 +232,9 @@
       "id": "EXAM-CS1002ProgrammingFundamentals-2026",
       "departments": [
         "CY",
-        "DS",
-        "AI",
         "SE",
+        "AI",
+        "DS",
         "CS"
       ],
       "batch": "2026",
@@ -386,8 +386,8 @@
       "id": "EXAM-CS1004ObjectOrientedProgramming-2025",
       "departments": [
         "CS",
-        "AI",
-        "SE"
+        "SE",
+        "AI"
       ],
       "batch": "2025",
       "course_name": "CS1004 Object Oriented Programming",
@@ -444,9 +444,9 @@
       "id": "EXAM-SS1013IdeologyandConstitutionofPakistan-2026",
       "departments": [
         "CY",
-        "DS",
-        "AI",
         "SE",
+        "AI",
+        "DS",
         "CS"
       ],
       "batch": "2026",
@@ -483,9 +483,9 @@
       "id": "EXAM-CS2001DataStructures-2025",
       "departments": [
         "CY",
-        "DS",
-        "AI",
         "SE",
+        "AI",
+        "DS",
         "CS"
       ],
       "batch": "2025",
@@ -498,9 +498,9 @@
       "id": "EXAM-CS2009DesignandAnalysisofAlgorithms-2024",
       "departments": [
         "CS",
-        "DS",
+        "SE",
         "AI",
-        "SE"
+        "DS"
       ],
       "batch": "2024",
       "course_name": "CS2009  Design and Analysis of Algorithms",
@@ -670,9 +670,9 @@
       "id": "EXAM-MT1003CalculusandAnalyticalGeometry-2026",
       "departments": [
         "CY",
-        "DS",
-        "AI",
         "SE",
+        "AI",
+        "DS",
         "CS"
       ],
       "batch": "2026",
@@ -696,9 +696,9 @@
       "id": "EXAM-MT1004LinearAlgebra-2025",
       "departments": [
         "CY",
-        "DS",
-        "AI",
         "SE",
+        "AI",
+        "DS",
         "CS"
       ],
       "batch": "2025",
