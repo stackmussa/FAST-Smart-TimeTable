@@ -1,5 +1,5 @@
 {
-  "last_updated": 1796167613,
+  "last_updated": 1796235849,
   "changed_schools": [
     "computing",
     "engineering"
@@ -10,49 +10,59 @@
   ],
   "status_changes": [
     {
-      "id": "FSC-THU-D303-1300-AIB",
-      "course": "LA",
-      "day": "Thursday",
-      "section": "AI-B",
+      "id": "FSC-MON-IT Lab 1 (D210)-1130-DSB",
+      "course": "COAL Lab",
+      "day": "Monday (Dead Week)",
+      "section": "DS-B",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-FRI-IT Lab 3 (D213)-1430-AIA",
+      "id": "FSC-THU-C303-1555-CSD",
+      "course": "Seerah",
+      "day": "Thursday",
+      "section": "CS-D",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C303-1130-CSA",
+      "course": "Deep Learn",
+      "day": "Monday (Dead Week)",
+      "section": "CS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-FRI-D312-0830-AIA",
       "course": "COAL Lab",
       "day": "Friday",
       "section": "AI-A",
-      "field": "is_repeat",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-WED-D315-1430-DSA",
-      "course": "Agentic AI",
-      "day": "Wednesday",
-      "section": "DS-A",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-WED-C311-1130-CSB",
-      "course": "Algo",
-      "day": "Wednesday",
-      "section": "CS-B",
+      "id": "FSC-FRI-D306-1000-CSA",
+      "course": "LA",
+      "day": "Friday",
+      "section": "CS-A",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-WED-D302-1000-AIA",
-      "course": "Knowl Rep",
-      "day": "Wednesday",
+      "id": "FSC-FRI-C305-1000-AIA",
+      "course": "PF Lab",
+      "day": "Friday",
       "section": "AI-A",
       "field": "is_rescheduled",
       "old": null,
@@ -60,38 +70,8 @@
       "school": "computing"
     },
     {
-      "id": "FSC-THU-C602-0830-AIC",
-      "course": "Algo",
-      "day": "Thursday",
-      "section": "AI-C",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-THU-C405-1430-AIA",
-      "course": "Comp Net",
-      "day": "Thursday",
-      "section": "AI-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-THU-C302-1130-CSG",
-      "course": "PF",
-      "day": "Thursday",
-      "section": "CS-G",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D304-1430-CSF",
-      "course": "App HCI",
+      "id": "FSC-FRI-D305-1430-CSF",
+      "course": "Data St Lab",
       "day": "Friday",
       "section": "CS-F",
       "field": "is_rescheduled",
@@ -100,9 +80,39 @@
       "school": "computing"
     },
     {
-      "id": "FSC-MON-C302-1130-CSE",
-      "course": "SDA",
+      "id": "FSC-SAT-IT Lab 1 (D210)-0830-AIB",
+      "course": "COAL Lab",
+      "day": "Saturday",
+      "section": "AI-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-THU-C302-1430-CSF",
+      "course": "IICT Lab",
+      "day": "Thursday",
+      "section": "CS-F",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C304-1130-AIC",
+      "course": "Pak Studies",
       "day": "Monday (Dead Week)",
+      "section": "AI-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-THU-D415-0830-CSE",
+      "course": "Data St",
+      "day": "Thursday",
       "section": "CS-E",
       "field": "is_rescheduled",
       "old": null,
@@ -110,49 +120,69 @@
       "school": "computing"
     },
     {
-      "id": "FSC-FRI-D302-1300-AIA",
-      "course": "TBW",
+      "id": "FSC-MON-C303-1000-CSA",
+      "course": "Deep Learn",
+      "day": "Monday (Dead Week)",
+      "section": "CS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-FRI-D306-0830-CSE",
+      "course": "LA",
       "day": "Friday",
-      "section": "AI-A",
+      "section": "CS-E",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-FRI-D304-1000-AIA",
-      "course": "Knowl Rep",
+      "id": "FSC-FRI-Margala 4 (C212-1430-DSB",
+      "course": "PF Lab",
       "day": "Friday",
-      "section": "AI-A",
+      "section": "DS-B",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-THU-D405-1430-CSJ",
-      "course": "SDA",
+      "id": "FSC-FRI-D306-1130-CSB",
+      "course": "LA",
+      "day": "Friday",
+      "section": "CS-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-IT Lab 1 (D210)-0830-DSA",
+      "course": "COAL Lab",
+      "day": "Monday (Dead Week)",
+      "section": "DS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-THU-D412-1130-DSC",
+      "course": "Calculus",
       "day": "Thursday",
-      "section": "CS-J",
+      "section": "DS-C",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-THU-C408-1300-AIB",
-      "course": "Algo",
+      "id": "FSC-THU-D414-1130-CSD",
+      "course": "Data St",
       "day": "Thursday",
-      "section": "AI-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-WED-C407-1000-CSD",
-      "course": "TBW",
-      "day": "Wednesday",
       "section": "CS-D",
       "field": "is_rescheduled",
       "old": null,
@@ -160,155 +190,65 @@
       "school": "computing"
     },
     {
-      "id": "FSC-FRI-IT Lab 3 (D213)-1430-CSA",
-      "course": "COAL Lab",
-      "day": "Friday",
-      "section": "CS-A",
-      "field": "is_repeat",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D304-1130-AIA",
-      "course": "Knowl Rep",
-      "day": "Friday",
-      "section": "AI-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-WED-C311-1000-CSA",
-      "course": "Algo",
-      "day": "Wednesday",
-      "section": "CS-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-C311-1300-CYB",
-      "course": "Web Prog",
-      "day": "Friday",
-      "section": "CY-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-IT Lab 3 (D213)-1430-DSA",
-      "course": "COAL Lab",
-      "day": "Friday",
-      "section": "DS-A",
-      "field": "is_repeat",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D305-1000-SEA",
-      "course": "LA",
-      "day": "Friday",
-      "section": "SE-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D302-1430-AIA",
+      "id": "FSC-THU-C403-1430-CSC",
       "course": "TBW",
-      "day": "Friday",
-      "section": "AI-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C302-0830-AIB",
-      "course": "LA",
-      "day": "Monday (Dead Week)",
-      "section": "AI-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D304-1300-CSG",
-      "course": "App HCI",
-      "day": "Friday",
-      "section": "CS-G",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-WED-C408-1555-SEE",
-      "course": "PF",
-      "day": "Wednesday",
-      "section": "SE-E",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-C309-0830-AIB",
-      "course": "PF",
-      "day": "Friday",
-      "section": "AI-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C302-1300-CSB",
-      "course": "SDA",
-      "day": "Monday (Dead Week)",
-      "section": "CS-B",
-      "field": "is_rescheduled",
-      "old": false,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-IT Lab 4GPU (D203)-1430-DSA",
-      "course": "Intro to DS Lab",
-      "day": "Friday",
-      "section": "DS-A",
-      "field": "is_rescheduled",
-      "old": false,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-IT Lab 4GPU (D203)-1430-DSA",
-      "course": "Intro to DS Lab",
-      "day": "Friday",
-      "section": "DS-A",
-      "field": "is_repeat",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-THU-Cyber (D514)-0830-CYA",
-      "course": "Project",
       "day": "Thursday",
-      "section": "CY-A",
+      "section": "CS-C",
       "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-WED-D304-1430-AIC",
+      "course": "PF Lab",
+      "day": "Wednesday",
+      "section": "AI-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-SAT-Margala 1 (C209)-1430-AIB",
+      "course": "PF Lab",
+      "day": "Saturday",
+      "section": "AI-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-WED-CRawal 4 (C512)-1430-CSF",
+      "course": "Data St Lab",
+      "day": "Wednesday",
+      "section": "CS-F",
+      "field": "is_cancelled",
       "old": false,
       "new": true,
       "school": "computing"
+    },
+    {
+      "id": "FSC-WED-IT Lab 2 (D211)-0830-CSF",
+      "course": "IICT Lab",
+      "day": "Wednesday",
+      "section": "CS-F",
+      "field": "is_cancelled",
+      "old": false,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSE-WED-B019-1125",
+      "course": "7.0",
+      "day": "Wednesday",
+      "section": "Unknown",
+      "field": "is_elective",
+      "old": null,
+      "new": false,
+      "school": "engineering"
     }
   ],
-  "last_checked": "2026-12-01T23:26:53.122968Z"
+  "last_checked": "2026-12-02T18:24:09.390074Z"
 }
