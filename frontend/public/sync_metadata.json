@@ -1,102 +1,11 @@
 {
-  "last_updated": 1796378448,
+  "last_updated": 1796410497,
   "changed_schools": [
     "computing"
   ],
   "changed_files": [
     "Computing"
   ],
-  "status_changes": [
-    {
-      "id": "FSC-MON-IT Lab 2 (D211)-0830-AIB",
-      "course": "PF Lab",
-      "day": "Monday (Dead Week)",
-      "section": "AI-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C305-0830-DSB",
-      "course": "LA",
-      "day": "Monday (Dead Week)",
-      "section": "DS-B",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C302-1130-CSE",
-      "course": "SDA",
-      "day": "Monday (Dead Week)",
-      "section": "CS-E",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-IT Lab 1 (D210)-1130-DSB",
-      "course": "COAL Lab",
-      "day": "Monday (Dead Week)",
-      "section": "DS-B",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C302-1300-CSB",
-      "course": "SDA",
-      "day": "Monday (Dead Week)",
-      "section": "CS-B",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C302-0830-AIB",
-      "course": "LA",
-      "day": "Monday (Dead Week)",
-      "section": "AI-B",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C304-1130-AIC",
-      "course": "Pak Studies",
-      "day": "Monday (Dead Week)",
-      "section": "AI-C",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-IT Lab 1 (D210)-0830-DSA",
-      "course": "COAL Lab",
-      "day": "Monday (Dead Week)",
-      "section": "DS-A",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C305-1000-DSB",
-      "course": "LA",
-      "day": "Monday (Dead Week)",
-      "section": "DS-B",
-      "field": "is_rescheduled",
-      "old": true,
-      "new": false,
-      "school": "computing"
-    }
-  ],
-  "last_checked": "2026-12-04T10:00:48.897303Z"
+  "status_changes": [],
+  "last_checked": "2026-12-04T18:54:57.997326Z"
 }
