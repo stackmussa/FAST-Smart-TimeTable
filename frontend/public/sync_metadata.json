@@ -1,5 +1,5 @@
 {
-  "last_updated": 1796327306,
+  "last_updated": 1796378448,
   "changed_schools": [
     "computing"
   ],
@@ -8,110 +8,10 @@
   ],
   "status_changes": [
     {
-      "id": "FSC-FRI-C307-1130-CSB",
-      "course": "App HCI",
-      "day": "Friday",
-      "section": "CS-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D312-1130-CSE",
-      "course": "DLD",
-      "day": "Friday",
-      "section": "CS-E",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D303-0830-SEA",
-      "course": "Info Sec",
-      "day": "Friday",
-      "section": "SE-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C304-1000-CSA&B",
-      "course": "MLOps",
-      "day": "Saturday",
-      "section": "CS-A&B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C303-0830-DSA",
-      "course": "LA",
-      "day": "Saturday",
-      "section": "DS-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D313-1430-CSF",
-      "course": "IICT Lab",
-      "day": "Friday",
-      "section": "CS-F",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-THU-D313-1555-DSC",
-      "course": "Seerah",
-      "day": "Thursday",
-      "section": "DS-C",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C303-1000-DSA",
-      "course": "LA",
-      "day": "Saturday",
-      "section": "DS-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-MON-C305-1000-DSB",
-      "course": "LA",
+      "id": "FSC-MON-IT Lab 2 (D211)-0830-AIB",
+      "course": "PF Lab",
       "day": "Monday (Dead Week)",
-      "section": "DS-B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C304-1130-CSA&B",
-      "course": "MLOps",
-      "day": "Saturday",
-      "section": "CS-A&B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-D313-1200-CSA",
-      "course": "Seerah",
-      "day": "Friday",
-      "section": "CS-A",
+      "section": "AI-B",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
@@ -123,70 +23,80 @@
       "day": "Monday (Dead Week)",
       "section": "DS-B",
       "field": "is_rescheduled",
-      "old": null,
-      "new": true,
+      "old": true,
+      "new": false,
       "school": "computing"
     },
     {
-      "id": "FSC-FRI-D313-0830-CSF",
-      "course": "Data St Lab",
-      "day": "Friday",
-      "section": "CS-F",
+      "id": "FSC-MON-C302-1130-CSE",
+      "course": "SDA",
+      "day": "Monday (Dead Week)",
+      "section": "CS-E",
       "field": "is_rescheduled",
-      "old": null,
-      "new": true,
+      "old": true,
+      "new": false,
       "school": "computing"
     },
     {
-      "id": "FSC-FRI-D312-1430-CSD",
-      "course": "IICT Lab",
-      "day": "Friday",
-      "section": "CS-D",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C304-1300-CSA&B",
-      "course": "MLOps",
-      "day": "Saturday",
-      "section": "CS-A&B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-C307-1000-CSA",
-      "course": "App HCI",
-      "day": "Friday",
-      "section": "CS-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-FRI-C302-0830-CYB",
-      "course": "AP",
-      "day": "Friday",
-      "section": "CY-B",
-      "field": "is_rescheduled",
-      "old": false,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-THU-Cyber (D514)-1130-CYA",
+      "id": "FSC-MON-IT Lab 1 (D210)-1130-DSB",
       "course": "COAL Lab",
-      "day": "Thursday",
-      "section": "CY-A",
-      "field": "is_cancelled",
-      "old": false,
-      "new": true,
+      "day": "Monday (Dead Week)",
+      "section": "DS-B",
+      "field": "is_rescheduled",
+      "old": true,
+      "new": false,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C302-1300-CSB",
+      "course": "SDA",
+      "day": "Monday (Dead Week)",
+      "section": "CS-B",
+      "field": "is_rescheduled",
+      "old": true,
+      "new": false,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C302-0830-AIB",
+      "course": "LA",
+      "day": "Monday (Dead Week)",
+      "section": "AI-B",
+      "field": "is_rescheduled",
+      "old": true,
+      "new": false,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C304-1130-AIC",
+      "course": "Pak Studies",
+      "day": "Monday (Dead Week)",
+      "section": "AI-C",
+      "field": "is_rescheduled",
+      "old": true,
+      "new": false,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-IT Lab 1 (D210)-0830-DSA",
+      "course": "COAL Lab",
+      "day": "Monday (Dead Week)",
+      "section": "DS-A",
+      "field": "is_rescheduled",
+      "old": true,
+      "new": false,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C305-1000-DSB",
+      "course": "LA",
+      "day": "Monday (Dead Week)",
+      "section": "DS-B",
+      "field": "is_rescheduled",
+      "old": true,
+      "new": false,
       "school": "computing"
     }
   ],
-  "last_checked": "2026-12-03T19:48:26.186213Z"
+  "last_checked": "2026-12-04T10:00:48.897303Z"
 }
