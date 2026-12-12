@@ -1,11 +1,54 @@
 {
-  "last_updated": 1796410497,
+  "last_updated": 1797046044,
   "changed_schools": [
-    "computing"
+    "computing",
+    "engineering"
   ],
   "changed_files": [
-    "Computing"
+    "Computing",
+    "Engineering"
   ],
-  "status_changes": [],
-  "last_checked": "2026-12-04T18:54:57.997326Z"
+  "status_changes": [
+    {
+      "id": "FSC-MON-C309-1400-CSC",
+      "course": "TBW",
+      "day": "Monday (Dead Week)",
+      "section": "CS-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-MON-C309-1200-CSD",
+      "course": "TBW",
+      "day": "Monday (Dead Week)",
+      "section": "CS-D",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSE-MON-B027-0955",
+      "course": "Embedded Systems",
+      "day": "Monday",
+      "section": "EE-A",
+      "field": "is_elective",
+      "old": null,
+      "new": false,
+      "school": "engineering"
+    },
+    {
+      "id": "FSE-WED-B019-1125",
+      "course": "FSE Faculty Meeting",
+      "day": "Wednesday",
+      "section": "Unknown",
+      "field": "is_elective",
+      "old": false,
+      "new": null,
+      "school": "engineering"
+    }
+  ],
+  "last_checked": "2026-12-12T03:27:24.553408Z"
 }
