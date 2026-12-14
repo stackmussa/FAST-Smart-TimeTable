@@ -1,5 +1,5 @@
 {
-  "last_updated": 1797046044,
+  "last_updated": 1797245433,
   "changed_schools": [
     "computing",
     "engineering"
@@ -10,20 +10,70 @@
   ],
   "status_changes": [
     {
-      "id": "FSC-MON-C309-1400-CSC",
-      "course": "TBW",
-      "day": "Monday (Dead Week)",
-      "section": "CS-C",
+      "id": "FSC-SAT-IT Lab 1 (D210)-0830-AIB",
+      "course": "COAL Lab",
+      "day": "Saturday",
+      "section": "AI-B",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-MON-C309-1200-CSD",
-      "course": "TBW",
-      "day": "Monday (Dead Week)",
-      "section": "CS-D",
+      "id": "FSC-SAT-C304-1000-CSA&B",
+      "course": "MLOps",
+      "day": "Saturday",
+      "section": "CS-A&B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-SAT-C304-1300-CSA&B",
+      "course": "MLOps",
+      "day": "Saturday",
+      "section": "CS-A&B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-SAT-C303-1000-DSA",
+      "course": "LA",
+      "day": "Saturday",
+      "section": "DS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-SAT-IT Lab 4GPU (D203)-1130-DSC",
+      "course": "PF Lab",
+      "day": "Saturday",
+      "section": "DS-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-SAT-C303-0830-DSA",
+      "course": "LA",
+      "day": "Saturday",
+      "section": "DS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-SAT-C304-1130-CSA&B",
+      "course": "MLOps",
+      "day": "Saturday",
+      "section": "CS-A&B",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
@@ -31,24 +81,14 @@
     },
     {
       "id": "FSE-MON-B027-0955",
-      "course": "Embedded Systems",
+      "course": "Physics for Engr.",
       "day": "Monday",
       "section": "EE-A",
-      "field": "is_elective",
-      "old": null,
-      "new": false,
-      "school": "engineering"
-    },
-    {
-      "id": "FSE-WED-B019-1125",
-      "course": "FSE Faculty Meeting",
-      "day": "Wednesday",
-      "section": "Unknown",
       "field": "is_elective",
       "old": false,
       "new": null,
       "school": "engineering"
     }
   ],
-  "last_checked": "2026-12-12T03:27:24.553408Z"
+  "last_checked": "2026-12-14T10:50:33.553673Z"
 }
