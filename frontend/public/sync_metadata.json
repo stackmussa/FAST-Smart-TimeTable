@@ -1,94 +1,582 @@
 {
-  "last_updated": 1797245433,
+  "last_updated": 1797321804,
   "changed_schools": [
-    "computing",
-    "engineering"
+    "computing"
   ],
   "changed_files": [
-    "Computing",
-    "Engineering"
+    "Computing"
   ],
   "status_changes": [
     {
-      "id": "FSC-SAT-IT Lab 1 (D210)-0830-AIB",
-      "course": "COAL Lab",
-      "day": "Saturday",
-      "section": "AI-B",
+      "id": "FSC-TUE-C304-1000-CSH",
+      "course": "SDA",
+      "day": "Tuesday",
+      "section": "CS-H",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-SAT-C304-1000-CSA&B",
-      "course": "MLOps",
-      "day": "Saturday",
-      "section": "CS-A&B",
+      "id": "FSC-TUE-C307-1130-CSA",
+      "course": "Data St",
+      "day": "Tuesday",
+      "section": "CS-A",
       "field": "is_rescheduled",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-SAT-C304-1300-CSA&B",
-      "course": "MLOps",
-      "day": "Saturday",
-      "section": "CS-A&B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C303-1000-DSA",
-      "course": "LA",
-      "day": "Saturday",
+      "id": "FSC-TUE-D306-1555-DSA",
+      "course": "COAL",
+      "day": "Tuesday",
       "section": "DS-A",
-      "field": "is_rescheduled",
+      "field": "is_repeat",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-SAT-IT Lab 4GPU (D203)-1130-DSC",
-      "course": "PF Lab",
-      "day": "Saturday",
-      "section": "DS-C",
-      "field": "is_rescheduled",
+      "id": "FSC-TUE-D401-0830-SEA",
+      "course": "Process Mining",
+      "day": "Tuesday",
+      "section": "SE-A",
+      "field": "is_repeat",
       "old": null,
       "new": true,
       "school": "computing"
     },
     {
-      "id": "FSC-SAT-C303-0830-DSA",
-      "course": "LA",
-      "day": "Saturday",
-      "section": "DS-A",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSC-SAT-C304-1130-CSA&B",
+      "id": "FSC-TUE-D404-1130-CSA",
       "course": "MLOps",
-      "day": "Saturday",
-      "section": "CS-A&B",
-      "field": "is_rescheduled",
-      "old": null,
-      "new": true,
-      "school": "computing"
-    },
-    {
-      "id": "FSE-MON-B027-0955",
-      "course": "Physics for Engr.",
-      "day": "Monday",
-      "section": "EE-A",
+      "day": "Tuesday",
+      "section": "CS-A",
       "field": "is_elective",
-      "old": false,
-      "new": null,
-      "school": "engineering"
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D402-1130-CYD2",
+      "course": "Func Eng Lab - 2",
+      "day": "Tuesday",
+      "section": "CY-D2",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D404-1555-CYB",
+      "course": "Digital Sustain",
+      "day": "Tuesday",
+      "section": "CY-B",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C605-1130-SEC",
+      "course": "Algo",
+      "day": "Tuesday",
+      "section": "SE-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D413-1300-CSA",
+      "course": "Stat Modeling",
+      "day": "Tuesday",
+      "section": "CS-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D306-1555-AIA",
+      "course": "COAL",
+      "day": "Tuesday",
+      "section": "AI-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C304-1555-CSD",
+      "course": "Seerah",
+      "day": "Tuesday",
+      "section": "CS-D",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D406-1130-CSA",
+      "course": "Agentic AI",
+      "day": "Tuesday",
+      "section": "CS-A",
+      "field": "is_elective",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C302-1130-CSF",
+      "course": "Calculus",
+      "day": "Tuesday",
+      "section": "CS-F",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D404-1300-CSA",
+      "course": "Digital Sustain",
+      "day": "Tuesday",
+      "section": "CS-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D301-1430-AIB2",
+      "course": "Func Eng Lab - 2",
+      "day": "Tuesday",
+      "section": "AI-B2",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D501-1555-CYC",
+      "course": "Ideology of Pak",
+      "day": "Tuesday",
+      "section": "CY-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D404-1555-CSB",
+      "course": "Digital Sustain",
+      "day": "Tuesday",
+      "section": "CS-B",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D313-1130-AIA",
+      "course": "Edge Comp",
+      "day": "Tuesday",
+      "section": "AI-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C407-1230-AIA",
+      "course": "Seerah",
+      "day": "Tuesday",
+      "section": "AI-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C311-0830-CSB",
+      "course": "SDA",
+      "day": "Tuesday",
+      "section": "CS-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D402-0830-SEE1",
+      "course": "Func Eng Lab - 1",
+      "day": "Tuesday",
+      "section": "SE-E1",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C307-1430-CSC",
+      "course": "OOP",
+      "day": "Tuesday",
+      "section": "CS-C",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D413-1130-AIC",
+      "course": "Business Research",
+      "day": "Tuesday",
+      "section": "AI-C",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C601-1430-AIB1",
+      "course": "Func Eng Lab - 1",
+      "day": "Tuesday",
+      "section": "AI-B1",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C307-1555-CSD",
+      "course": "OOP",
+      "day": "Tuesday",
+      "section": "CS-D",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D505-0830-CYB",
+      "course": "Cloud Comp",
+      "day": "Tuesday",
+      "section": "CY-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D313-1300-AIA",
+      "course": "Edge Comp",
+      "day": "Tuesday",
+      "section": "AI-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D505-1430-CYA",
+      "course": "Sec Ops",
+      "day": "Tuesday",
+      "section": "CY-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C602-0830-DSC2",
+      "course": "Func Eng Lab - 2",
+      "day": "Tuesday",
+      "section": "DS-C2",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C408-1555-SEA",
+      "course": "Game Design",
+      "day": "Tuesday",
+      "section": "SE-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D506-1300-CYB",
+      "course": "Pak Studies",
+      "day": "Tuesday",
+      "section": "CY-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D416-1000-CYA",
+      "course": "Vulnerability Asses.",
+      "day": "Tuesday",
+      "section": "CY-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D413-1430-CYD",
+      "course": "PF",
+      "day": "Tuesday",
+      "section": "CY-D",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-Cyber (D514)-1430-CYC",
+      "course": "AI Lab",
+      "day": "Tuesday",
+      "section": "CY-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D411-1300-CSD",
+      "course": "PDC",
+      "day": "Tuesday",
+      "section": "CS-D",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D413-1000-CSB",
+      "course": "MLOps",
+      "day": "Tuesday",
+      "section": "CS-B",
+      "field": "is_elective",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C307-1300-DSA",
+      "course": "OS",
+      "day": "Tuesday",
+      "section": "DS-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D411-1430-CSA",
+      "course": "PDC",
+      "day": "Tuesday",
+      "section": "CS-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C607-1430-SEA",
+      "course": "AI Led Transform",
+      "day": "Tuesday",
+      "section": "SE-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D505-1300-CYA",
+      "course": "Cloud Comp",
+      "day": "Tuesday",
+      "section": "CY-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D405-1430-DSA",
+      "course": "Intro to DS Lab",
+      "day": "Tuesday",
+      "section": "DS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C407-1000-SEA",
+      "course": "HCI",
+      "day": "Tuesday",
+      "section": "SE-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D414-1130-CS3Z",
+      "course": "Calculus",
+      "day": "Tuesday",
+      "section": "CS-3Z",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D414-1130-CS3Z",
+      "course": "Calculus",
+      "day": "Tuesday",
+      "section": "CS-3Z",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C406-1130-CSF",
+      "course": "TBW",
+      "day": "Tuesday",
+      "section": "CS-F",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C605-1430-SEE",
+      "course": "Calculus",
+      "day": "Tuesday",
+      "section": "SE-E",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C403-1430-CSG",
+      "course": "TBW",
+      "day": "Tuesday",
+      "section": "CS-G",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D404-1300-CYA",
+      "course": "Digital Sustain",
+      "day": "Tuesday",
+      "section": "CY-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-IT Lab 3 (D213)-1130-CYB",
+      "course": "COAL Lab",
+      "day": "Tuesday",
+      "section": "CY-B",
+      "field": "is_cancelled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C409-1000-SEA",
+      "course": "Formal Methods",
+      "day": "Tuesday",
+      "section": "SE-A",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C308-1555-CSB",
+      "course": "Discrete",
+      "day": "Tuesday",
+      "section": "CS-B",
+      "field": "is_repeat",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D304-1430-AIC",
+      "course": "LA",
+      "day": "Tuesday",
+      "section": "AI-C",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C309-1000-CSE",
+      "course": "Comp Arch",
+      "day": "Tuesday",
+      "section": "CS-E",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D315-1555-DSA",
+      "course": "Agentic AI",
+      "day": "Tuesday",
+      "section": "DS-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D406-1300-CSB",
+      "course": "Agentic AI",
+      "day": "Tuesday",
+      "section": "CS-B",
+      "field": "is_elective",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-D313-1555-DSB",
+      "course": "Seerah",
+      "day": "Tuesday",
+      "section": "DS-B",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
+    },
+    {
+      "id": "FSC-TUE-C604-0830-SEA",
+      "course": "UHQ-II",
+      "day": "Tuesday",
+      "section": "SE-A",
+      "field": "is_rescheduled",
+      "old": null,
+      "new": true,
+      "school": "computing"
     }
   ],
-  "last_checked": "2026-12-14T10:50:33.553673Z"
+  "last_checked": "2026-12-15T08:03:24.708573Z"
 }
