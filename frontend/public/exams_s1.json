@@ -15,10 +15,10 @@
     {
       "id": "EXAM-SS1012FunctionalEnglish-2026",
       "departments": [
+        "AI",
+        "CY",
         "SE",
         "CS",
-        "CY",
-        "AI",
         "DS"
       ],
       "batch": "2026",
@@ -52,9 +52,9 @@
     {
       "id": "EXAM-EE2003ComputerOrganizationandAssemblyLanguage-2025",
       "departments": [
-        "CY",
         "AI",
         "DS",
+        "CY",
         "SE"
       ],
       "batch": "2025",
@@ -231,10 +231,10 @@
     {
       "id": "EXAM-CS1002ProgrammingFundamentals-2026",
       "departments": [
+        "AI",
+        "CY",
         "SE",
         "CS",
-        "CY",
-        "AI",
         "DS"
       ],
       "batch": "2026",
@@ -257,8 +257,8 @@
     {
       "id": "EXAM-SS1015PakistanStudies-2025",
       "departments": [
-        "CY",
         "AI",
+        "CY",
         "SE"
       ],
       "batch": "2025",
@@ -443,10 +443,10 @@
     {
       "id": "EXAM-SS1013IdeologyandConstitutionofPakistan-2026",
       "departments": [
+        "AI",
+        "CY",
         "SE",
         "CS",
-        "CY",
-        "AI",
         "DS"
       ],
       "batch": "2026",
@@ -482,10 +482,10 @@
     {
       "id": "EXAM-CS2001DataStructures-2025",
       "departments": [
+        "AI",
+        "CY",
         "SE",
         "CS",
-        "CY",
-        "AI",
         "DS"
       ],
       "batch": "2025",
@@ -669,10 +669,10 @@
     {
       "id": "EXAM-MT1003CalculusandAnalyticalGeometry-2026",
       "departments": [
+        "AI",
+        "CY",
         "SE",
         "CS",
-        "CY",
-        "AI",
         "DS"
       ],
       "batch": "2026",
@@ -695,10 +695,10 @@
     {
       "id": "EXAM-MT1004LinearAlgebra-2025",
       "departments": [
+        "AI",
+        "CY",
         "SE",
         "CS",
-        "CY",
-        "AI",
         "DS"
       ],
       "batch": "2025",
@@ -913,9 +913,9 @@
     {
       "id": "EXAM-AF1003IntroductiontoFinancialAccounting-2026",
       "departments": [
-        "BBA",
         "FT",
         "AF",
+        "BBA",
         "BA"
       ],
       "batch": "2026",
@@ -939,8 +939,8 @@
     {
       "id": "EXAM-AF3001FinancialManagement-2024",
       "departments": [
-        "BBA",
         "AF",
+        "BBA",
         "BA"
       ],
       "batch": "2024",
@@ -975,8 +975,8 @@
     {
       "id": "EXAM-SS1007IslamicStudies/Ethics-2026",
       "departments": [
-        "BBA",
-        "FT"
+        "FT",
+        "BBA"
       ],
       "batch": "2026",
       "course_name": "SS1007 Islamic Studies/Ethics",
@@ -1211,8 +1211,8 @@
     {
       "id": "EXAM-SS2043CivicsandCommunityEngagement-2025",
       "departments": [
-        "BBA",
-        "FT"
+        "FT",
+        "BBA"
       ],
       "batch": "2025",
       "course_name": "SS2043 Civics and Community Engagement",
@@ -1368,9 +1368,9 @@
     {
       "id": "EXAM-SS1016English-I-2026",
       "departments": [
-        "BBA",
         "FT",
         "AF",
+        "BBA",
         "BA"
       ],
       "batch": "2026",
@@ -1393,8 +1393,8 @@
     {
       "id": "EXAM-MG2009DataAnalysisforBusinessII-2025",
       "departments": [
-        "BBA",
         "AF",
+        "BBA",
         "BA"
       ],
       "batch": "2025",
@@ -1418,8 +1418,8 @@
     {
       "id": "EXAM-SS1013IdeologyandConstitutionofPakistan-2025",
       "departments": [
-        "BBA",
-        "FT"
+        "FT",
+        "BBA"
       ],
       "batch": "2025",
       "course_name": "SS1013 Ideology and Constitution of Pakistan",
@@ -1573,8 +1573,8 @@
     {
       "id": "EXAM-CS1001ITinBusiness-2026",
       "departments": [
-        "BBA",
         "FT",
+        "BBA",
         "BA"
       ],
       "batch": "2026",
@@ -1597,9 +1597,9 @@
     {
       "id": "EXAM-MG2012BusinessEconomics-2025",
       "departments": [
-        "BBA",
         "FT",
         "AF",
+        "BBA",
         "BA"
       ],
       "batch": "2025",
@@ -1759,8 +1759,8 @@
     {
       "id": "EXAM-MT1001AppliedCalculus-2026",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2026",
       "course_name": "MT1001 Applied Calculus",
@@ -1826,8 +1826,8 @@
     {
       "id": "EXAM-EE2007DataCommunicationandNetworks-2024",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2024",
       "course_name": "EE2007 Data Communication and Networks",
@@ -1860,8 +1860,8 @@
     {
       "id": "EXAM-MG1008-OccupationalHealthandSafety-2026",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2026",
       "course_name": "MG1008 - Occupational Health and Safety",
@@ -1982,8 +1982,8 @@
     {
       "id": "EXAM-MT2013ComplexVariablesandTransforms-2025",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2025",
       "course_name": "MT2013 Complex Variables and Transforms",
@@ -2005,8 +2005,8 @@
     {
       "id": "EXAM-SS1005EnglishLanguage-2026",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2026",
       "course_name": "SS1005 English Language",
@@ -2039,8 +2039,8 @@
     {
       "id": "EXAM-NS1002PhysicsforEngineers-2026",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2026",
       "course_name": "NS1002 Physics for Engineers",
@@ -2117,8 +2117,8 @@
     {
       "id": "EXAM-CS1009ApplicationsofInformationCommunicationTechnologies-2026",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2026",
       "course_name": "CS1009 Applications of Information Communication Technologies",
@@ -2173,8 +2173,8 @@
     {
       "id": "EXAM-SS1015PakistanStudies-2026",
       "departments": [
-        "BEE",
-        "BCE"
+        "BCE",
+        "BEE"
       ],
       "batch": "2026",
       "course_name": "SS1015 Pakistan Studies",
