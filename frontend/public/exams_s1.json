@@ -52,8 +52,8 @@
     {
       "id": "EXAM-EE2003ComputerOrganizationandAssemblyLanguage-2025",
       "departments": [
-        "CY",
         "SE",
+        "CY",
         "AI",
         "DS"
       ],
@@ -181,9 +181,9 @@
     {
       "id": "EXAM-AI4009GenerativeAI-2023",
       "departments": [
-        "SE",
         "CS",
-        "AI"
+        "AI",
+        "SE"
       ],
       "batch": "2023",
       "course_name": "AI4009 Generative AI",
@@ -217,9 +217,9 @@
     {
       "id": "EXAM-SS2012TechnicalandBusinessWriting-2024",
       "departments": [
-        "SE",
         "CS",
         "AI",
+        "SE",
         "DS"
       ],
       "batch": "2024",
@@ -257,8 +257,8 @@
     {
       "id": "EXAM-SS1015PakistanStudies-2025",
       "departments": [
-        "CY",
         "SE",
+        "CY",
         "AI"
       ],
       "batch": "2025",
@@ -385,9 +385,9 @@
     {
       "id": "EXAM-CS1004ObjectOrientedProgramming-2025",
       "departments": [
-        "SE",
         "CS",
-        "AI"
+        "AI",
+        "SE"
       ],
       "batch": "2025",
       "course_name": "CS1004 Object Oriented Programming",
@@ -409,8 +409,8 @@
     {
       "id": "EXAM-CS3002InformationSecurity-2023",
       "departments": [
-        "SE",
-        "CS"
+        "CS",
+        "SE"
       ],
       "batch": "2023",
       "course_name": "CS3002 Information Security",
@@ -497,9 +497,9 @@
     {
       "id": "EXAM-CS2009DesignandAnalysisofAlgorithms-2024",
       "departments": [
-        "SE",
         "CS",
         "AI",
+        "SE",
         "DS"
       ],
       "batch": "2024",
@@ -522,9 +522,9 @@
     {
       "id": "EXAM-CS4001ProfessionalPracticesinIT-2023",
       "departments": [
-        "SE",
         "CS",
-        "CY"
+        "CY",
+        "SE"
       ],
       "batch": "2023",
       "course_name": "CS4001 Professional Practices in IT",
@@ -535,8 +535,8 @@
     {
       "id": "EXAM-CS4039SoftwareforMobileDevices-2023",
       "departments": [
-        "SE",
-        "CS"
+        "CS",
+        "SE"
       ],
       "batch": "2023",
       "course_name": "CS4039 Software for Mobile Devices",
@@ -868,8 +868,8 @@
     {
       "id": "EXAM-CS3006ParallelandDistributedComputing-2023",
       "departments": [
-        "SE",
-        "CS"
+        "CS",
+        "SE"
       ],
       "batch": "2023",
       "course_name": "CS3006 Parallel and Distributed Computing",
@@ -913,9 +913,9 @@
     {
       "id": "EXAM-AF1003IntroductiontoFinancialAccounting-2026",
       "departments": [
-        "BA",
         "FT",
         "BBA",
+        "BA",
         "AF"
       ],
       "batch": "2026",
@@ -975,8 +975,8 @@
     {
       "id": "EXAM-SS1007IslamicStudies/Ethics-2026",
       "departments": [
-        "FT",
-        "BBA"
+        "BBA",
+        "FT"
       ],
       "batch": "2026",
       "course_name": "SS1007 Islamic Studies/Ethics",
@@ -1141,8 +1141,8 @@
     {
       "id": "EXAM-MG1011BusinessMathematics-2026",
       "departments": [
-        "BA",
         "FT",
+        "BA",
         "AF"
       ],
       "batch": "2026",
@@ -1211,8 +1211,8 @@
     {
       "id": "EXAM-SS2043CivicsandCommunityEngagement-2025",
       "departments": [
-        "FT",
-        "BBA"
+        "BBA",
+        "FT"
       ],
       "batch": "2025",
       "course_name": "SS2043 Civics and Community Engagement",
@@ -1368,9 +1368,9 @@
     {
       "id": "EXAM-SS1016English-I-2026",
       "departments": [
-        "BA",
         "FT",
         "BBA",
+        "BA",
         "AF"
       ],
       "batch": "2026",
@@ -1418,8 +1418,8 @@
     {
       "id": "EXAM-SS1013IdeologyandConstitutionofPakistan-2025",
       "departments": [
-        "FT",
-        "BBA"
+        "BBA",
+        "FT"
       ],
       "batch": "2025",
       "course_name": "SS1013 Ideology and Constitution of Pakistan",
@@ -1573,9 +1573,9 @@
     {
       "id": "EXAM-CS1001ITinBusiness-2026",
       "departments": [
-        "FT",
+        "BA",
         "BBA",
-        "BA"
+        "FT"
       ],
       "batch": "2026",
       "course_name": "CS1001 IT in Business",
@@ -1597,9 +1597,9 @@
     {
       "id": "EXAM-MG2012BusinessEconomics-2025",
       "departments": [
-        "BA",
         "FT",
         "BBA",
+        "BA",
         "AF"
       ],
       "batch": "2025",
@@ -1634,8 +1634,8 @@
     {
       "id": "EXAM-MG3003BasicEconometrics-2024",
       "departments": [
-        "BA",
         "FT",
+        "BA",
         "AF"
       ],
       "batch": "2024",
